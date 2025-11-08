@@ -1,0 +1,20 @@
+[
+  {
+    "title": "News Site Platform",
+    "description": "Comprehensive news platform in Next.js, and MongoDB with user authentication and CMS.",
+    "link": "https://scopeza.vercel.app/",
+    "image": "/images/project1.png"
+  },
+  {
+    "title": "Meddys Africana Bukka",
+    "description": "Mini e-commerce website in React.js.",
+    "link": "https://meddys.onrender.com/",
+    "image": "/images/project2.png"
+  },
+  {
+    "title": "Portfolio Landing Page",
+    "description": "High-converting landing page with animations and email capture.",
+    "link": "https://abrahamdev.vercel.app/",
+    "image": "/images/project3.png"
+  }
+]

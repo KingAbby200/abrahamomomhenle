@@ -1,6 +1,8 @@
+// next.config.mjs
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  // This disables Turbopack completely
+  webpackDevMiddleware: config => config,
 };
 
 export default nextConfig;
